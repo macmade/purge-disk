@@ -1,0 +1,357 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXCopyFilesBuildPhase section */
+		05CFE2602E9FB00500270F51 /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = /usr/share/man/man1/;
+			dstSubfolderSpec = 0;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 1;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0571A6BD2E9FFB7B00435694 /* FUNDING.yml */ = {isa = PBXFileReference; lastKnownFileType = text.yaml; path = FUNDING.yml; sourceTree = "<group>"; };
+		0571A6BF2E9FFB7B00435694 /* C++.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "C++.xcconfig"; sourceTree = "<group>"; };
+		0571A6C02E9FFB7B00435694 /* Modules.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Modules.xcconfig; sourceTree = "<group>"; };
+		0571A6C12E9FFB7B00435694 /* Objective-C.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Objective-C.xcconfig"; sourceTree = "<group>"; };
+		0571A6C32E9FFB7B00435694 /* All-Languages.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "All-Languages.xcconfig"; sourceTree = "<group>"; };
+		0571A6C42E9FFB7B00435694 /* C++.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "C++.xcconfig"; sourceTree = "<group>"; };
+		0571A6C52E9FFB7B00435694 /* Objective-C.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Objective-C.xcconfig"; sourceTree = "<group>"; };
+		0571A6C62E9FFB7B00435694 /* Objective-C-ARC.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Objective-C-ARC.xcconfig"; sourceTree = "<group>"; };
+		0571A6C82E9FFB7B00435694 /* Address-Sanitizer.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Address-Sanitizer.xcconfig"; sourceTree = "<group>"; };
+		0571A6C92E9FFB7B00435694 /* Code-Generation.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Code-Generation.xcconfig"; sourceTree = "<group>"; };
+		0571A6CA2E9FFB7B00435694 /* Language.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Language.xcconfig; sourceTree = "<group>"; };
+		0571A6CB2E9FFB7B00435694 /* Preprocessing.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Preprocessing.xcconfig; sourceTree = "<group>"; };
+		0571A6CC2E9FFB7B00435694 /* Undefined-Behavior-Sanitizer.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Undefined-Behavior-Sanitizer.xcconfig"; sourceTree = "<group>"; };
+		0571A6CD2E9FFB7B00435694 /* Warning-Policies.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Warning-Policies.xcconfig"; sourceTree = "<group>"; };
+		0571A6CE2E9FFB7B00435694 /* Warnings.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Warnings.xcconfig; sourceTree = "<group>"; };
+		0571A6D02E9FFB7B00435694 /* Analysis-Policy.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Analysis-Policy.xcconfig"; sourceTree = "<group>"; };
+		0571A6D12E9FFB7B00435694 /* Apple-APIs.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Apple-APIs.xcconfig"; sourceTree = "<group>"; };
+		0571A6D22E9FFB7B00435694 /* Generic-Issues.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Generic-Issues.xcconfig"; sourceTree = "<group>"; };
+		0571A6D32E9FFB7B00435694 /* Objective-C.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Objective-C.xcconfig"; sourceTree = "<group>"; };
+		0571A6D42E9FFB7B00435694 /* Security.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Security.xcconfig; sourceTree = "<group>"; };
+		0571A6D62E9FFB7B00435694 /* Issues.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Issues.xcconfig; sourceTree = "<group>"; };
+		0571A6D82E9FFB7B00435694 /* Code-Generation.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Code-Generation.xcconfig"; sourceTree = "<group>"; };
+		0571A6D92E9FFB7B00435694 /* General.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = General.xcconfig; sourceTree = "<group>"; };
+		0571A6DA2E9FFB7B00435694 /* Language.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Language.xcconfig; sourceTree = "<group>"; };
+		0571A6DB2E9FFB7B00435694 /* Warnings-Policies.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Warnings-Policies.xcconfig"; sourceTree = "<group>"; };
+		0571A6DD2E9FFB7B00435694 /* Apple-LLVM.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Apple-LLVM.xcconfig"; sourceTree = "<group>"; };
+		0571A6DE2E9FFB7B00435694 /* Architectures.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Architectures.xcconfig; sourceTree = "<group>"; };
+		0571A6DF2E9FFB7B00435694 /* Build-Options.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Build-Options.xcconfig"; sourceTree = "<group>"; };
+		0571A6E02E9FFB7B00435694 /* Deployment.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Deployment.xcconfig; sourceTree = "<group>"; };
+		0571A6E12E9FFB7B00435694 /* Search-Paths.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Search-Paths.xcconfig"; sourceTree = "<group>"; };
+		0571A6E22E9FFB7B00435694 /* Signing.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Signing.xcconfig; sourceTree = "<group>"; };
+		0571A6E32E9FFB7B00435694 /* Static-Analyzer.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Static-Analyzer.xcconfig"; sourceTree = "<group>"; };
+		0571A6E42E9FFB7B00435694 /* Swift-Compiler.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Swift-Compiler.xcconfig"; sourceTree = "<group>"; };
+		0571A6E62E9FFB7B00435694 /* ccache.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = ccache.sh; sourceTree = "<group>"; };
+		0571A6E72E9FFB7B00435694 /* ccache-config.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = "ccache-config.sh"; sourceTree = "<group>"; };
+		0571A6E92E9FFB7B00435694 /* .gitignore */ = {isa = PBXFileReference; lastKnownFileType = text; path = .gitignore; sourceTree = "<group>"; };
+		0571A6EA2E9FFB7B00435694 /* CODE_OF_CONDUCT.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CODE_OF_CONDUCT.md; sourceTree = "<group>"; };
+		0571A6EB2E9FFB7B00435694 /* Common.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Common.xcconfig; sourceTree = "<group>"; };
+		0571A6EC2E9FFB7B00435694 /* Debug.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Debug.xcconfig; sourceTree = "<group>"; };
+		0571A6ED2E9FFB7B00435694 /* Debug - ccache.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Debug - ccache.xcconfig"; sourceTree = "<group>"; };
+		0571A6EE2E9FFB7B00435694 /* Debug - Library.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Debug - Library.xcconfig"; sourceTree = "<group>"; };
+		0571A6EF2E9FFB7B00435694 /* Debug - zld.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Debug - zld.xcconfig"; sourceTree = "<group>"; };
+		0571A6F02E9FFB7B00435694 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		0571A6F12E9FFB7B00435694 /* Release.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Release.xcconfig; sourceTree = "<group>"; };
+		0571A6F22E9FFB7B00435694 /* Release - ccache.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Release - ccache.xcconfig"; sourceTree = "<group>"; };
+		0571A6F32E9FFB7B00435694 /* Release - Library.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Release - Library.xcconfig"; sourceTree = "<group>"; };
+		05CFE2622E9FB00500270F51 /* purge-disk */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "purge-disk"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		05CFE2642E9FB00500270F51 /* purge-disk */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "purge-disk";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		05CFE25F2E9FB00500270F51 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0571A6BE2E9FFB7B00435694 /* .github */ = {
+			isa = PBXGroup;
+			children = (
+				0571A6BD2E9FFB7B00435694 /* FUNDING.yml */,
+			);
+			path = .github;
+			sourceTree = "<group>";
+		};
+		0571A6C22E9FFB7B00435694 /* Language */ = {
+			isa = PBXGroup;
+			children = (
+				0571A6BF2E9FFB7B00435694 /* C++.xcconfig */,
+				0571A6C02E9FFB7B00435694 /* Modules.xcconfig */,
+				0571A6C12E9FFB7B00435694 /* Objective-C.xcconfig */,
+			);
+			path = Language;
+			sourceTree = "<group>";
+		};
+		0571A6C72E9FFB7B00435694 /* Warnings */ = {
+			isa = PBXGroup;
+			children = (
+				0571A6C32E9FFB7B00435694 /* All-Languages.xcconfig */,
+				0571A6C42E9FFB7B00435694 /* C++.xcconfig */,
+				0571A6C52E9FFB7B00435694 /* Objective-C.xcconfig */,
+				0571A6C62E9FFB7B00435694 /* Objective-C-ARC.xcconfig */,
+			);
+			path = Warnings;
+			sourceTree = "<group>";
+		};
+		0571A6CF2E9FFB7B00435694 /* Apple-LLVM */ = {
+			isa = PBXGroup;
+			children = (
+				0571A6C22E9FFB7B00435694 /* Language */,
+				0571A6C72E9FFB7B00435694 /* Warnings */,
+				0571A6C82E9FFB7B00435694 /* Address-Sanitizer.xcconfig */,
+				0571A6C92E9FFB7B00435694 /* Code-Generation.xcconfig */,
+				0571A6CA2E9FFB7B00435694 /* Language.xcconfig */,
+				0571A6CB2E9FFB7B00435694 /* Preprocessing.xcconfig */,
+				0571A6CC2E9FFB7B00435694 /* Undefined-Behavior-Sanitizer.xcconfig */,
+				0571A6CD2E9FFB7B00435694 /* Warning-Policies.xcconfig */,
+				0571A6CE2E9FFB7B00435694 /* Warnings.xcconfig */,
+			);
+			path = "Apple-LLVM";
+			sourceTree = "<group>";
+		};
+		0571A6D52E9FFB7B00435694 /* Issues */ = {
+			isa = PBXGroup;
+			children = (
+				0571A6D02E9FFB7B00435694 /* Analysis-Policy.xcconfig */,
+				0571A6D12E9FFB7B00435694 /* Apple-APIs.xcconfig */,
+				0571A6D22E9FFB7B00435694 /* Generic-Issues.xcconfig */,
+				0571A6D32E9FFB7B00435694 /* Objective-C.xcconfig */,
+				0571A6D42E9FFB7B00435694 /* Security.xcconfig */,
+			);
+			path = Issues;
+			sourceTree = "<group>";
+		};
+		0571A6D72E9FFB7B00435694 /* Static-Analyzer */ = {
+			isa = PBXGroup;
+			children = (
+				0571A6D52E9FFB7B00435694 /* Issues */,
+				0571A6D62E9FFB7B00435694 /* Issues.xcconfig */,
+			);
+			path = "Static-Analyzer";
+			sourceTree = "<group>";
+		};
+		0571A6DC2E9FFB7B00435694 /* Swift-Compiler */ = {
+			isa = PBXGroup;
+			children = (
+				0571A6D82E9FFB7B00435694 /* Code-Generation.xcconfig */,
+				0571A6D92E9FFB7B00435694 /* General.xcconfig */,
+				0571A6DA2E9FFB7B00435694 /* Language.xcconfig */,
+				0571A6DB2E9FFB7B00435694 /* Warnings-Policies.xcconfig */,
+			);
+			path = "Swift-Compiler";
+			sourceTree = "<group>";
+		};
+		0571A6E52E9FFB7B00435694 /* Common */ = {
+			isa = PBXGroup;
+			children = (
+				0571A6CF2E9FFB7B00435694 /* Apple-LLVM */,
+				0571A6D72E9FFB7B00435694 /* Static-Analyzer */,
+				0571A6DC2E9FFB7B00435694 /* Swift-Compiler */,
+				0571A6DD2E9FFB7B00435694 /* Apple-LLVM.xcconfig */,
+				0571A6DE2E9FFB7B00435694 /* Architectures.xcconfig */,
+				0571A6DF2E9FFB7B00435694 /* Build-Options.xcconfig */,
+				0571A6E02E9FFB7B00435694 /* Deployment.xcconfig */,
+				0571A6E12E9FFB7B00435694 /* Search-Paths.xcconfig */,
+				0571A6E22E9FFB7B00435694 /* Signing.xcconfig */,
+				0571A6E32E9FFB7B00435694 /* Static-Analyzer.xcconfig */,
+				0571A6E42E9FFB7B00435694 /* Swift-Compiler.xcconfig */,
+			);
+			path = Common;
+			sourceTree = "<group>";
+		};
+		0571A6E82E9FFB7B00435694 /* Scripts */ = {
+			isa = PBXGroup;
+			children = (
+				0571A6E62E9FFB7B00435694 /* ccache.sh */,
+				0571A6E72E9FFB7B00435694 /* ccache-config.sh */,
+			);
+			path = Scripts;
+			sourceTree = "<group>";
+		};
+		0571A6F42E9FFB7B00435694 /* xcconfig */ = {
+			isa = PBXGroup;
+			children = (
+				0571A6BE2E9FFB7B00435694 /* .github */,
+				0571A6E52E9FFB7B00435694 /* Common */,
+				0571A6E82E9FFB7B00435694 /* Scripts */,
+				0571A6E92E9FFB7B00435694 /* .gitignore */,
+				0571A6EA2E9FFB7B00435694 /* CODE_OF_CONDUCT.md */,
+				0571A6EB2E9FFB7B00435694 /* Common.xcconfig */,
+				0571A6EC2E9FFB7B00435694 /* Debug.xcconfig */,
+				0571A6ED2E9FFB7B00435694 /* Debug - ccache.xcconfig */,
+				0571A6EE2E9FFB7B00435694 /* Debug - Library.xcconfig */,
+				0571A6EF2E9FFB7B00435694 /* Debug - zld.xcconfig */,
+				0571A6F02E9FFB7B00435694 /* README.md */,
+				0571A6F12E9FFB7B00435694 /* Release.xcconfig */,
+				0571A6F22E9FFB7B00435694 /* Release - ccache.xcconfig */,
+				0571A6F32E9FFB7B00435694 /* Release - Library.xcconfig */,
+			);
+			name = xcconfig;
+			path = Submodules/xcconfig;
+			sourceTree = "<group>";
+		};
+		05CFE2592E9FB00500270F51 = {
+			isa = PBXGroup;
+			children = (
+				0571A6F42E9FFB7B00435694 /* xcconfig */,
+				05CFE2642E9FB00500270F51 /* purge-disk */,
+				05CFE2632E9FB00500270F51 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		05CFE2632E9FB00500270F51 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				05CFE2622E9FB00500270F51 /* purge-disk */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		05CFE2612E9FB00500270F51 /* purge-disk */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 05CFE2692E9FB00500270F51 /* Build configuration list for PBXNativeTarget "purge-disk" */;
+			buildPhases = (
+				05CFE25E2E9FB00500270F51 /* Sources */,
+				05CFE25F2E9FB00500270F51 /* Frameworks */,
+				05CFE2602E9FB00500270F51 /* CopyFiles */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				05CFE2642E9FB00500270F51 /* purge-disk */,
+			);
+			name = "purge-disk";
+			packageProductDependencies = (
+			);
+			productName = "purge-disk";
+			productReference = 05CFE2622E9FB00500270F51 /* purge-disk */;
+			productType = "com.apple.product-type.tool";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		05CFE25A2E9FB00500270F51 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1630;
+				LastUpgradeCheck = 1630;
+				TargetAttributes = {
+					05CFE2612E9FB00500270F51 = {
+						CreatedOnToolsVersion = 16.3;
+					};
+				};
+			};
+			buildConfigurationList = 05CFE25D2E9FB00500270F51 /* Build configuration list for PBXProject "purge-disk" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 05CFE2592E9FB00500270F51;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 05CFE2632E9FB00500270F51 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				05CFE2612E9FB00500270F51 /* purge-disk */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		05CFE25E2E9FB00500270F51 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		05CFE2672E9FB00500270F51 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0571A6EC2E9FFB7B00435694 /* Debug.xcconfig */;
+			buildSettings = {
+				MACOSX_DEPLOYMENT_TARGET = 13.5;
+			};
+			name = Debug;
+		};
+		05CFE2682E9FB00500270F51 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0571A6F12E9FFB7B00435694 /* Release.xcconfig */;
+			buildSettings = {
+				MACOSX_DEPLOYMENT_TARGET = 13.5;
+			};
+			name = Release;
+		};
+		05CFE26A2E9FB00500270F51 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		05CFE26B2E9FB00500270F51 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		05CFE25D2E9FB00500270F51 /* Build configuration list for PBXProject "purge-disk" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				05CFE2672E9FB00500270F51 /* Debug */,
+				05CFE2682E9FB00500270F51 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		05CFE2692E9FB00500270F51 /* Build configuration list for PBXNativeTarget "purge-disk" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				05CFE26A2E9FB00500270F51 /* Debug */,
+				05CFE26B2E9FB00500270F51 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 05CFE25A2E9FB00500270F51 /* Project object */;
+}
