@@ -65,6 +65,9 @@
 		0571A6F12E9FFB7B00435694 /* Release.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Release.xcconfig; sourceTree = "<group>"; };
 		0571A6F22E9FFB7B00435694 /* Release - ccache.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Release - ccache.xcconfig"; sourceTree = "<group>"; };
 		0571A6F32E9FFB7B00435694 /* Release - Library.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Release - Library.xcconfig"; sourceTree = "<group>"; };
+		0571A7672EA265DB00435694 /* CODE_OF_CONDUCT.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CODE_OF_CONDUCT.md; sourceTree = "<group>"; };
+		0571A7682EA265DB00435694 /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		0571A7692EA265DB00435694 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		05CFE2622E9FB00500270F51 /* purge-disk */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "purge-disk"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -216,6 +219,9 @@
 		05CFE2592E9FB00500270F51 = {
 			isa = PBXGroup;
 			children = (
+				0571A7692EA265DB00435694 /* README.md */,
+				0571A7682EA265DB00435694 /* LICENSE */,
+				0571A7672EA265DB00435694 /* CODE_OF_CONDUCT.md */,
 				0571A6F42E9FFB7B00435694 /* xcconfig */,
 				05CFE2642E9FB00500270F51 /* purge-disk */,
 				05CFE2632E9FB00500270F51 /* Products */,
