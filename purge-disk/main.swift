@@ -73,8 +73,12 @@ do
     }
 
     try FileManager.default.removeItem( at: file )
+
+    handle.closeFile()
+    exit( EXIT_SUCCESS )
 }
 catch
 {
     print( "Error: \( error.localizedDescription )" )
+    exit( EXIT_FAILURE )
 }
