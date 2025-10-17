@@ -12,6 +12,12 @@ purge-disk
 
 Reclaims purgeable disk space on macOS.
 
+### Installation
+
+```bash
+brew install macmade/tap/purge-disk
+```
+
 License
 -------
 
